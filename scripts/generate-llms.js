@@ -154,7 +154,7 @@ Tech stack: Unity, C#, C++, Unreal Engine, PlayCanvas (TypeScript), FishNet, Pho
 
 - C++ gameplay in Unreal Engine 5: built the full VR interaction layer (grab, throw, hand presence, physics-driven ball handling) for VR Basketball on standalone Meta Quest 2, no Blueprints
 - Real-time multiplayer rewrite for Truco Animado, an established mobile card game on Google Play (networking layer, matchmaking, lobby)
-- Multiple Unity titles across genres: 2D multiplayer platformer (Mercenary Rush), Donkey Kong 2 remake, Rick Dangerous remake with a junior team I mentored, endless runner (Fox Trot), educational adventure (Sanja Runner)
+- Multiple Unity titles across genres: 2.5D multiplayer platformer (Mercenary Rush), Donkey Kong 2 remake, Rick Dangerous remake with a junior team I mentored, endless runner (Fox Trot), educational adventure (Sanja Runner)
 - Custom Unity tools on the Asset Store (Pivot Editor)
 - Currently working on an independent title for 2026
 

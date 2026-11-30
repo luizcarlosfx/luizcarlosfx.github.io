@@ -73,7 +73,7 @@ Tech stack: Unity, C#, C++, Unreal Engine, PlayCanvas (TypeScript), FishNet, Pho
 
 - C++ gameplay in Unreal Engine 5: built the full VR interaction layer (grab, throw, hand presence, physics-driven ball handling) for VR Basketball on standalone Meta Quest 2, no Blueprints
 - Real-time multiplayer rewrite for Truco Animado, an established mobile card game on Google Play (networking layer, matchmaking, lobby)
-- Multiple Unity titles across genres: 2D multiplayer platformer (Mercenary Rush), Donkey Kong 2 remake, Rick Dangerous remake with a junior team I mentored, endless runner (Fox Trot), educational adventure (Sanja Runner)
+- Multiple Unity titles across genres: 2.5D multiplayer platformer (Mercenary Rush), Donkey Kong 2 remake, Rick Dangerous remake with a junior team I mentored, endless runner (Fox Trot), educational adventure (Sanja Runner)
 - Custom Unity tools on the Asset Store (Pivot Editor)
 - Currently working on an independent title for 2026
 
@@ -124,7 +124,7 @@ Key contributions:
 - Backend services in ASP.NET Core
 - Led cross-functional teams across the full lifecycle
 
-Learn more at xrproj.com (https://www.xrproj.com)
+Open two real procedures in the browser, a valve disassembly (https://web.xrproj.com/_vO-awNf9M2/index.html?procedureId=c3c7cd6e4e3047ce9dccdcdd185bb031) and a car brake inspection (https://web.xrproj.com/fPgEK5ZTXU5/index.html). Both run on the PlayCanvas web client, and the steps are in Portuguese. Learn more at xrproj.com (https://www.xrproj.com)
 
 ---
 
@@ -500,7 +500,7 @@ The project is currently on hold; revisiting it in the future is on the roadmap.
 ### Mercenary Rush
 *Tags: games*
 
-**Mercenary Rush** is a 2D multiplayer platformer and shooter I built in 2014 as a capstone project during my Computer Science degree, with the whole character controller written from scratch on a raw Rigidbody2D. The idea was to run through platformer levels in multiplayer while shooting and using powers on the other players.
+**Mercenary Rush** is a 2.5D multiplayer platformer and shooter I built in 2014 as a capstone project during my Computer Science degree, with the whole character controller written from scratch on a raw Rigidbody2D. The idea was to run through platformer levels in multiplayer while shooting and using powers on the other players.
 
 The controller handles short and long jumps, wall slide and wall jump, ledge hang and climb up, wall and ladder climbing, buoyancy in water, and two kinds of rope. One is a rope you climb and set swinging, and the other is a horizontal rope you grab and move along, like in Donkey Kong Country 2. The levels also have portals and laser beams. I got two weapons working, with an aim system where inverse kinematics blends into the Mecanim animations.
 

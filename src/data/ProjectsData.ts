@@ -35,7 +35,7 @@ export const allProjects = [
     </div>
     <div class="paragraph">
         <div class="notice">
-            Learn more at <a href="https://www.xrproj.com" target="_blank">xrproj.com</a>
+            Open two real procedures in the browser, a <a href="https://web.xrproj.com/_vO-awNf9M2/index.html?procedureId=c3c7cd6e4e3047ce9dccdcdd185bb031" target="_blank">valve disassembly</a> and a <a href="https://web.xrproj.com/fPgEK5ZTXU5/index.html" target="_blank">car brake inspection</a>. Both run on the PlayCanvas web client, and the steps are in Portuguese. Learn more at <a href="https://www.xrproj.com" target="_blank">xrproj.com</a>
         </div>
     </div>
     `, "#4DB6AC", "formulaxr", ["tools-sdks", "vr"]),
@@ -566,7 +566,7 @@ export const allProjects = [
     new ProjectData("mercenary-rush", "Mercenary Rush", "img/projects/mercenary-rush.png",
     `
     <div class="paragraph">
-        <strong>Mercenary Rush</strong> is a 2D multiplayer platformer and shooter I built in 2014 as a capstone project during my Computer Science degree, with the whole character controller written from scratch on a raw Rigidbody2D. The idea was to run through platformer levels in multiplayer while shooting and using powers on the other players.
+        <strong>Mercenary Rush</strong> is a 2.5D multiplayer platformer and shooter I built in 2014 as a capstone project during my Computer Science degree, with the whole character controller written from scratch on a raw Rigidbody2D. The idea was to run through platformer levels in multiplayer while shooting and using powers on the other players.
     </div>
     <div class="paragraph">
         The controller handles short and long jumps, wall slide and wall jump, ledge hang and climb up, wall and ladder climbing, buoyancy in water, and two kinds of rope. One is a rope you climb and set swinging, and the other is a horizontal rope you grab and move along, like in Donkey Kong Country 2. The levels also have portals and laser beams. I got two weapons working, with an aim system where inverse kinematics blends into the Mecanim animations.
